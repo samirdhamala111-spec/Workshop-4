@@ -1,0 +1,14 @@
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\bin\Debug\net10.0\Task3.exe
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\bin\Debug\net10.0\Task3.deps.json
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\bin\Debug\net10.0\Task3.runtimeconfig.json
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\bin\Debug\net10.0\Task3.dll
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\bin\Debug\net10.0\Task3.pdb
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.AssemblyInfoInputs.cache
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.AssemblyInfo.cs
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.csproj.CoreCompileInputs.cache
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.dll
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\refint\Task3.dll
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.pdb
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\Task3.genruntimeconfig.cache
+C:\Users\samir\Desktop\workshop3\Workshop4\ConsoleApp1\obj\Debug\net10.0\ref\Task3.dll
